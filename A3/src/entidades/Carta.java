@@ -1,5 +1,7 @@
 package entidades;
 
+
+//carta
 public class Carta extends Produto {
 
 	private String raridade;
